@@ -1,0 +1,166 @@
+font-face {
+  font-family: 'MyHankenGrotesque';
+  src: url('./HankenGrotesk-VariableFont_wght.ttf') format('truetype'); 
+  font-weight: 100 900;
+  font-style:normal;
+}
+
+body {
+    margin: 0;
+    background-color: #ecf2ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'MyHankenGrotesque', sans-serif;
+}
+
+
+
+div.perant {
+    display: grid;
+    grid-template-columns: 375px 375px;
+    border-radius: 30px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.05);
+    background-color: #ffffff; 
+    overflow: hidden; 
+}
+
+
+div.results {
+    background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    border-radius: 30px;
+    font-size: 20px;          
+    font-weight: 700;       
+    color: hsl(241, 100%, 89%);
+}
+
+
+div.summary {
+    background-color: #ffffff;
+    color: #303b5a;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 15px;        
+    font-weight: 800;
+}
+
+.summary .choice { 
+  margin-bottom: 30px; 
+}
+
+
+.choice{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+
+}
+
+div.choice p {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.re{
+    background-color:hsla(0, 100%, 67%, 0.05);
+    border-radius: 20px;
+}
+
+.me{
+    background-color:hsla(39, 100%, 56%, 0.05) ;
+    border-radius: 20px;
+}
+
+.ve{
+    background-color:hsla(166, 100%, 37%, 0.05) ;
+    border-radius: 20px;
+}
+
+.vi{
+    background-color:hsla(234, 85%, 45%, 0.05);
+    border-radius: 20px;
+}
+
+.click{
+    height: 50px !important;
+    color: #ffffff;
+    background-color: hsl(224, 30%, 27%);
+    border-radius: 25px;
+    text-align: center;
+    cursor: pointer;
+    font-size: larger;
+}
+
+.click:hover {
+  background-color: #7857ff;
+}
+
+.cir{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(to bottom, hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+}
+
+.last{
+    font-size: 17px;
+    font-weight: 700;
+    color: hsl(241, 100%, 89%);
+}
+
+.rea{
+    padding-right:100px;
+    color:#FF5757;
+}
+
+.mem{
+    padding-right:100px;
+    color:#FFB01F;
+}
+
+.ver{
+    padding-right:100px;
+    color:#00BB81;
+}
+
+.vis{
+    padding-right:100px;
+    color:#1123D3;
+}
+
+.ss{
+  font-size: 70px;        
+  font-weight: 800;         
+  color: hsl(241, 100%, 89%);
+  margin: 0;
+  line-height: 1;
+  height: 75px;
+}
+
+.bn{
+  margin: 0;
+ }
+
+.gr{
+    color: white;
+}
+
+
